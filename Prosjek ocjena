@@ -1,0 +1,12 @@
+
+def prosjek(ime, *ocjene):
+    if len(ocjene) == 0:
+        print(f"Učenik {ime} nema unesenih ocjena.")
+        return
+    prosjek_ocjena = sum(ocjene) / len(ocjene)
+    print(f"Prosjek učenika {ime} je: {prosjek_ocjena:.2f}")
+
+ocjene_ucenika = [5, 4, 5, 3, 4]
+
+prosjek("Marko", *ocjene_ucenika)
+```
