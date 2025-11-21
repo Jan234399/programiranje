@@ -1,0 +1,12 @@
+godine = int(input("Unesite broj godina: "))
+visina = int(input("Unesite visinu u cm: "))
+if godine > 16:
+    if visina >= 160:
+        if visina <= 190:
+            print("Osoba se smije voziti u lunaparku!")
+        else:
+            print("Osoba je previsoka i ne smije se voziti.")
+    else:
+        print("Osoba je preniska i ne smije se voziti.")
+else:
+    print("Osoba je premlada i ne smije se voziti.")
